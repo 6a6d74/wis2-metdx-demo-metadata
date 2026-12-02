@@ -5,6 +5,8 @@ from wis2node import monitor as mon
 
 FIXTURES = Path(__file__).parent / "fixtures"
 GB_EVENTS = json.loads((FIXTURES / "gb-validation-events.json").read_text())
+# 2026-12-02: gb.wis2dev.io updated to the latest spec for our topic (channel under data.content)
+GB_EVENTS_2026_12 = json.loads((FIXTURES / "gb-validation-events-2026-12.json").read_text())
 
 
 def test_live_gb_validation_events():
@@ -12,6 +14,19 @@ def test_live_gb_validation_events():
     for ev in GB_EVENTS:
         assert mon.classify(ev) == mon.WNM_EVENT
         assert mon.wnm_id(ev) == "47505241-def9-411f-ae4a-cefa53abc7a2"
+        assert mon.severity(ev) == "ERROR"
+        assert mon.event_time(ev) is not None
+    assert "rel=canonical" in mon.errors(with_errors)[0]
+    assert mon.errors(without) == []
+
+
+def test_live_gb_validation_events_latest_spec():
+    with_errors, without = GB_EVENTS_2026_12
+    for ev in GB_EVENTS_2026_12:
+        assert "channel" not in ev["data"]
+        assert ev["data"]["content"]["channel"] == "origin/a/wis2/io-wis2dev-metdx-demo/metadata"
+        assert mon.classify(ev) == mon.WNM_EVENT
+        assert mon.wnm_id(ev) == "703903d8-e5c2-4385-8813-6e25fe1a83ed"
         assert mon.severity(ev) == "ERROR"
         assert mon.event_time(ev) is not None
     assert "rel=canonical" in mon.errors(with_errors)[0]
