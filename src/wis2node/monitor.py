@@ -4,6 +4,11 @@ Matching is deliberately tolerant: the event type codelist is still a draft
 and the live Global Broker already uses types (int.wmo.wis.wme.wnm.validation.*)
 that differ from the spec examples. We classify on the type and on the shape
 of `data.content`.
+
+The GB's event layout has changed once: until 2026-12 it put the topic at
+`data.channel`; since 2026-12-02 gb.wis2dev.io follows the spec for our topic
+and puts it at `data.content.channel`. Nothing here reads the channel, so both
+layouts work (tests cover both).
 """
 from __future__ import annotations
 

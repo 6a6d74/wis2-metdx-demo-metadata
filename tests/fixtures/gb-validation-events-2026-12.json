@@ -1,0 +1,55 @@
+[
+  {
+    "specversion": "1.0",
+    "type": "int.wmo.wis.wme.wnm.validation.schema",
+    "source": "io-wis2dev-global-broker",
+    "subject": "io-wis2dev-metdx-demo",
+    "id": "17e7b882-80c6-477c-a178-cf3fff0bfe58",
+    "time": "2026-12-02T12:11:37.203Z",
+    "datacontenttype": "application/json",
+    "dataschema": "https://schemas.wmo.int/wme/1.0.0/schemas/wis2-event-message-encoding-bundled.json",
+    "data": {
+      "conformsTo": [
+        "http://wis.wmo.int/spec/wme/1/conf/monitoring-event-message-core"
+      ],
+      "content": {
+        "channel": "origin/a/wis2/io-wis2dev-metdx-demo/metadata",
+        "wnm": {
+          "id": "703903d8-e5c2-4385-8813-6e25fe1a83ed",
+          "test": "metdx-demo publisher ACL check - not a WNM, please ignore",
+          "pubtime": "2026-12-02T12:11:37Z"
+        },
+        "title": "WIS2 Notification Message not compliant with the defined schema",
+        "errors": [
+          "WNM links require one and only one of rel=canonical, rel=update, rel=deletion. Please update before the end of the grace pertiod (2027-06-30)"
+        ]
+      },
+      "severity": "ERROR"
+    }
+  },
+  {
+    "specversion": "1.0",
+    "type": "int.wmo.wis.wme.wnm.validation.schema",
+    "source": "io-wis2dev-global-broker",
+    "subject": "io-wis2dev-metdx-demo",
+    "id": "416731e3-70e3-4817-b3e0-8e358bf13851",
+    "time": "2026-12-02T12:11:37.205Z",
+    "datacontenttype": "application/json",
+    "dataschema": "https://schemas.wmo.int/wme/1.0.0/schemas/wis2-event-message-encoding-bundled.json",
+    "data": {
+      "conformsTo": [
+        "http://wis.wmo.int/spec/wme/1/conf/monitoring-event-message-core"
+      ],
+      "content": {
+        "channel": "origin/a/wis2/io-wis2dev-metdx-demo/metadata",
+        "wnm": {
+          "id": "703903d8-e5c2-4385-8813-6e25fe1a83ed",
+          "test": "metdx-demo publisher ACL check - not a WNM, please ignore",
+          "pubtime": "2026-12-02T12:11:37Z"
+        },
+        "title": "WIS2 Notification Message not compliant with the defined schema"
+      },
+      "severity": "ERROR"
+    }
+  }
+]
