@@ -250,7 +250,7 @@
             }
         ],
         "created": "2026-11-05T18:11:15Z",
-        "updated": "2026-11-08T18:53:00Z",
+        "updated": "2026-12-03T15:00:00Z",
         "wmo:dataPolicy": "core",
         "externalIds": [
             {
@@ -281,21 +281,21 @@
         {
             "rel": "collection",
             "type": "application/json",
-            "href": "https://6a6d74.github.io/ecmwf-stac/stac/collection.json",
-            "title": "STAC catalog: root Collection (IFS 0.1\u00b0 oper)",
+            "href": "https://example.org/PLACEHOLDER-your-stac-catalog/stac/collection.json",
+            "title": "STAC catalog: root Collection (IFS 0.1\u00b0 oper) (PLACEHOLDER: the demo catalog is no longer maintained; build your own with https://github.com/wmo-im/metdx-demo/tree/main/docs/demo/ecmwf-stac)",
             "profile": "https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json"
         },
         {
             "rel": "related",
             "type": "text/html",
-            "href": "https://6a6d74.github.io/ecmwf-stac/browser/",
-            "title": "STAC Browser for this catalog"
+            "href": "https://example.org/PLACEHOLDER-your-stac-catalog/browser/",
+            "title": "STAC Browser for this catalog (PLACEHOLDER: the demo catalog is no longer maintained; build your own with https://github.com/wmo-im/metdx-demo/tree/main/docs/demo/ecmwf-stac)"
         },
         {
             "rel": "manifest",
             "type": "application/vnd+zarr",
-            "href": "https://pub-c0b5dafd5b604c39aea40eca9165a981.r2.dev/ifs-0p1-oper-azure",
-            "title": "Icechunk repository (analysis-ready cube, Zarr v3): virtual references to the GRIB2 files on Microsoft Planetary Computer; read-only over HTTPS with icechunk.http_storage, decode with gribberish",
+            "href": "https://example.org/PLACEHOLDER-your-icechunk-store/ifs-0p1-oper",
+            "title": "PLACEHOLDER: the demo store is no longer maintained; build your own with https://github.com/wmo-im/metdx-demo/tree/main/docs/demo/ecmwf-virtual-cube. Icechunk repository (analysis-ready cube, Zarr v3): virtual references to the GRIB2 files on Microsoft Planetary Computer; read-only over HTTPS with icechunk.http_storage, decode with gribberish",
             "profile": "https://icechunk.io/en/latest/spec/"
         },
         {
