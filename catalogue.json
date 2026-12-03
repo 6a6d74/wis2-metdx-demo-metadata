@@ -456,8 +456,47 @@
         "run_id": "47140273297",
         "run_url": "https://github.com/6a6d74/wis2-metdx-demo-metadata/actions/runs/47140273297",
         "action": "update",
-        "status": "pending",
-        "stamp": "20261203T153522Z"
+        "status": "ok",
+        "stamp": "20261203T153522Z",
+        "stage": "done",
+        "message_id": "cc2f9842-201c-48dd-9c24-537ac818086e",
+        "errors": [],
+        "warnings": [],
+        "ets": {
+          "summary": {
+            "PASSED": 12,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "WARNING": 0
+          },
+          "source": "io-wis2dev-labs-global-discovery-catalogue",
+          "failed": []
+        },
+        "kpi": {
+          "percentage": 87.368,
+          "grade": "A",
+          "score": 83,
+          "total": 95,
+          "source": "io-wis2dev-labs-global-discovery-catalogue"
+        },
+        "gdc": {
+          "status": "present",
+          "seconds": 0.5,
+          "url": "https://wmo-resource-catalogue.labs.wis2dev.io/collections/wis2-discovery-metadata/items/urn%3Awmo%3Amd%3Aint-ecmwf%3Aecmwf-opendata-ifs-0p1-oper?f=json"
+        },
+        "other_gdcs": [
+          {
+            "source": "ca-eccc-msc-global-discovery-catalogue",
+            "type": "int.wmo.wis.wme.event.wcmp2.ets",
+            "severity": "ERROR",
+            "summary": "rejected the record: Topic mismatch (io-wis2dev-metdx-demo != int-ecmwf)"
+          }
+        ],
+        "delivered": {
+          "local": 0.09,
+          "gb": 0.16
+        },
+        "log": "logs/47140273297/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.jsonl"
       },
       "title": "ECMWF physics-based deterministic forecast at 0.1\u00b0",
       "source_path": "metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.json",
@@ -703,6 +742,6 @@
       "deleted_at": null
     }
   },
-  "published_commit": "138cb529380552e8a48b1d2d5abced6aeb1cddd0",
-  "updated": "2026-12-03T15:35:24Z"
+  "published_commit": "01595dac45d91e08009d150552eab94f764fc400",
+  "updated": "2026-12-03T15:36:22Z"
 }
