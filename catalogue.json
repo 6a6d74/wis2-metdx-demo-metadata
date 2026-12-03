@@ -442,62 +442,31 @@
           "length": 15320,
           "published": "20261110T144106Z",
           "action": "update"
+        },
+        {
+          "path": "metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.20261203T153522Z.json",
+          "url": "https://6a6d74.github.io/wis2-metdx-demo-metadata/metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.20261203T153522Z.json",
+          "sha512_hex": "949943c562928298bb7bae489d167ae800daaae78fe893089896ba7b9b0b75b5980fa36f30eeeea040b1d5f77c069fa8511a703a707c12b980247a6ce253853c",
+          "length": 15782,
+          "published": "20261203T153522Z",
+          "action": "update"
         }
       ],
       "last_publication": {
-        "run_id": "42836494326",
-        "run_url": "https://github.com/6a6d74/wis2-metdx-demo-metadata/actions/runs/42836494326",
+        "run_id": "47140273297",
+        "run_url": "https://github.com/6a6d74/wis2-metdx-demo-metadata/actions/runs/47140273297",
         "action": "update",
-        "status": "ok",
-        "stamp": "20261110T144106Z",
-        "stage": "done",
-        "message_id": "cb91adf8-f1c5-490b-acc4-6185db71c99d",
-        "errors": [],
-        "warnings": [],
-        "ets": {
-          "summary": {
-            "PASSED": 12,
-            "FAILED": 0,
-            "SKIPPED": 0,
-            "WARNING": 0
-          },
-          "source": "io-wis2dev-labs-global-discovery-catalogue",
-          "failed": []
-        },
-        "kpi": {
-          "percentage": 87.368,
-          "grade": "A",
-          "score": 83,
-          "total": 95,
-          "source": "io-wis2dev-labs-global-discovery-catalogue"
-        },
-        "gdc": {
-          "status": "present",
-          "seconds": 1.0,
-          "url": "https://wmo-resource-catalogue.labs.wis2dev.io/collections/wis2-discovery-metadata/items/urn%3Awmo%3Amd%3Aint-ecmwf%3Aecmwf-opendata-ifs-0p1-oper?f=json"
-        },
-        "other_gdcs": [
-          {
-            "source": "ca-eccc-msc-global-discovery-catalogue",
-            "type": "int.wmo.wis.wme.event.wcmp2.ets",
-            "severity": "ERROR",
-            "summary": "rejected the record: Topic mismatch (io-wis2dev-metdx-demo != int-ecmwf)"
-          }
-        ],
-        "delivered": {
-          "local": 0.16,
-          "gb": 0.16
-        },
-        "log": "logs/42836494326/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.jsonl"
+        "status": "pending",
+        "stamp": "20261203T153522Z"
       },
       "title": "ECMWF physics-based deterministic forecast at 0.1\u00b0",
       "source_path": "metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.json",
-      "current_url": "https://6a6d74.github.io/wis2-metdx-demo-metadata/metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.20261110T144106Z.json",
-      "current_path": "metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.20261110T144106Z.json",
-      "sha512_hex": "e0b864160479a1dc33003f53f14854281b3e614f3b68803cf3655a7da065cc826c9a12d5366b0d891762ffbfeb9faf43b5a62d677121629fd376b0e5849906d2",
-      "sha512_b64": "4LhkFgR5odwzAD9T8UhUKBs+YU87aIA882VafaBlzIJsmhLVNmsNiRdi/7/rn69DtaYtZ3EhYp/TdrDlhJkG0g==",
-      "length": 15320,
-      "published": "20261110T144106Z",
+      "current_url": "https://6a6d74.github.io/wis2-metdx-demo-metadata/metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.20261203T153522Z.json",
+      "current_path": "metadata/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper/urn-wmo-md-int-ecmwf-ecmwf-opendata-ifs-0p1-oper.20261203T153522Z.json",
+      "sha512_hex": "949943c562928298bb7bae489d167ae800daaae78fe893089896ba7b9b0b75b5980fa36f30eeeea040b1d5f77c069fa8511a703a707c12b980247a6ce253853c",
+      "sha512_b64": "lJlDxWKSgpi7e65InRZ66ADaqueP6JMImJa6e5sLdbWYD6NvMO7uoECx1fd8Bp+oURpwOnB8ErmAJHps4lOFPA==",
+      "length": 15782,
+      "published": "20261203T153522Z",
       "deleted": false,
       "deleted_at": null
     },
@@ -735,5 +704,5 @@
     }
   },
   "published_commit": "138cb529380552e8a48b1d2d5abced6aeb1cddd0",
-  "updated": "2026-12-03T10:12:35Z"
+  "updated": "2026-12-03T15:35:24Z"
 }
